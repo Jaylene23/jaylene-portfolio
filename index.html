@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Jay Lene Tinga Mangotara, BS Information Technology student and aspiring web developer.">
+  <meta property="og:image" content="assets/jay-lene.jpg">
+  <title>Jay Lene Tinga Mangotara | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brand-name">Jay Lene Tinga Mangotara</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a class="nav-button" href="#contact">Contact ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-band" id="home">
+      <div class="container hero-inner">
+        <div class="hero-photo">
+          <span class="photo-halo"></span>
+          <figure class="portrait">
+            <img src="assets/jay-lene.jpg" alt="Portrait of Jay Lene Tinga Mangotara smiling, in a navy blazer and white collared shirt" width="819" height="1004" fetchpriority="high">
+          </figure>
+        </div>
+        <div class="hero-text">
+          <p class="eyebrow"><span class="status-dot"></span> FOURTH-YEAR IT STUDENT</p>
+          <h1>Hi, I'm Jay Lene<br><span class="name-accent">Tinga Mangotara</span></h1>
+          <p class="hero-role">BSIT Student &amp; Aspiring Web Developer</p>
+          <ul class="chips">
+            <li>Northern Bukidnon State College</li>
+            <li>BS Information Technology</li>
+            <li>Builder of SBO NEXUS &amp; WaterGuard</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View my projects ↗</a>
+            <a class="text-link" href="#contact">Get in touch →</a>
+          </div>
+          <p class="hero-place">Manolo Fortich, Bukidnon, Philippines</p>
+        </div>
+      </div>
+      <svg class="hero-wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40C180 80 360 0 720 30s540 50 720 10V80H0z" fill="#fff"/></svg>
+    </section>
+
+    <section class="section container" id="about">
+      <p class="section-label">ABOUT ME</p>
+      <div class="two-column">
+        <h2>Curious by nature.<br><span class="blue">Driven to create.</span></h2>
+        <div class="section-copy">
+          <p class="lead">I'm Jay Lene, a fourth-year BS Information Technology student at Northern Bukidnon State College in the Philippines.</p>
+          <p>I build web systems in PHP and MySQL, from a student organization platform to an IoT water leak monitor. I enjoy turning an everyday problem into something people can actually use.</p>
+          <a class="under-link" href="https://github.com/Jaylene23" target="_blank" rel="noopener noreferrer">Explore my GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <p class="section-label">MY SKILLS</p>
+        <div class="section-heading">
+          <h2>My technical <span class="blue">toolkit.</span></h2>
+          <p>Technologies I use in my coursework, capstone and personal projects.</p>
+        </div>
+        <div class="skill-groups">
+          <article class="skill-group"><h3>Frontend</h3><ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></article>
+          <article class="skill-group"><h3>Backend &amp; Database</h3><ul><li>PHP</li><li>MySQL</li></ul></article>
+          <article class="skill-group"><h3>Hardware &amp; IoT</h3><ul><li>ESP32</li><li>Arduino</li><li>Sensors</li></ul></article>
+          <article class="skill-group"><h3>Tools &amp; Hosting</h3><ul><li>XAMPP</li><li>GitHub</li><li>Hostinger</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <p class="section-label">EDUCATIONAL BACKGROUND</p>
+      <div class="education-list">
+        <div class="education-card">
+          <div class="education-icon">IT</div>
+          <div>
+            <p class="project-type">CURRENT</p>
+            <h2>Bachelor of Science in<br>Information Technology</h2>
+            <p class="degree">Northern Bukidnon State College</p>
+            <div class="education-tags"><span>Fourth Year</span><span>Philippines</span></div>
+          </div>
+          <span class="degree-mark">BSIT</span>
+        </div>
+        <div class="education-card education-card-sm">
+          <div class="education-icon">HS</div>
+          <div>
+            <p class="project-type">HIGH SCHOOL</p>
+            <h2>Manolo Fortich National High School</h2>
+          </div>
+        </div>
+        <div class="education-card education-card-sm">
+          <div class="education-icon">ES</div>
+          <div>
+            <p class="project-type">ELEMENTARY</p>
+            <h2>Dicklum Elementary School</h2>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--
+      OPTIONAL SECTIONS (same as Kenn Gumonan's layout): copy a block below, remove the comment marks
+      and fill in your real details. Add the matching link to the nav at the top.
+
+      <section class="section container" id="organizations">
+        <p class="section-label">ORGANIZATIONS</p>
+        <ul class="plain-list"><li>Position - Organization</li></ul>
+      </section>
+
+      <section class="section container" id="awards">
+        <p class="section-label">AWARDS</p>
+        <div class="entry-list">
+          <article class="entry"><h3>Award title</h3><p>Awarding body</p><small>Date, place</small></article>
+        </div>
+      </section>
+
+      <section class="section container" id="experience">
+        <p class="section-label">EXPERIENCE</p>
+        <div class="entry-list">
+          <article class="entry"><h3>Role</h3><p>Organization (year - year)</p><small>What you did</small></article>
+        </div>
+      </section>
+    -->
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <p class="section-label">MY PORTFOLIO</p>
+        <div class="section-heading">
+          <h2>Things I've <span class="blue">worked on.</span></h2>
+          <p>Systems I've built for school, my community and my own learning.</p>
+        </div>
+        <div class="work-grid">
+          <article class="work-card">
+            <div class="work-art"><strong>SBO<br>NEXUS<span>.</span></strong></div>
+            <div class="work-copy">
+              <h3>SBO NEXUS</h3>
+              <p>A web system for the NBSC Institute of Computer Studies student organization, with separate sides for students, SBO officers and the adviser. Treasurers upload financial reports that students can view by school year and semester.</p>
+              <div class="tags"><span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <a class="under-link" href="https://sbonexus.site" target="_blank" rel="noopener noreferrer">View project ↗</a>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="work-art"><strong>Water<br>Guard<span>.</span></strong></div>
+            <div class="work-copy">
+              <h3>WaterGuard</h3>
+              <p>An IoT water leak monitoring system. An ESP32 with a water sensor sends readings to a PHP and MySQL dashboard with Admin, Manager and User roles, analytics, notifications and CSV/PDF export.</p>
+              <div class="tags"><span>ESP32</span><span>Arduino</span><span>PHP</span><span>MySQL</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="section-label">GET IN TOUCH</p>
+          <h2>Have an idea?<br><span>Let's make it happen.</span></h2>
+          <p class="contact-description">Have a project in mind or just want to chat? Feel free to reach out.</p>
+          <div class="contact-links">
+            <a href="mailto:itsmejaylene23@gmail.com">itsmejaylene23@gmail.com</a>
+            <a href="https://github.com/Jaylene23" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/jay-lene-mangotara/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <label>Name<input type="text" name="name" required autocomplete="name"></label>
+          <label>Email<input type="email" name="email" required autocomplete="email"></label>
+          <label>Message<textarea name="message" rows="5" required></textarea></label>
+          <button class="button button-light" type="submit">Send message</button>
+          <p class="form-note">This opens your email app with the message filled in.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home"><span class="brand-name">Jay Lene Tinga Mangotara</span></a>
+      <span>Designed and built with curiosity.</span>
+      <span>© <span id="year"></span> Jay Lene Tinga Mangotara</span>
+    </div>
+  </footer>
+</body>
+</html>
